@@ -1,0 +1,12 @@
+Sortowanie uczniów alfabetycznie według nazwisk.
+
+Sortowanie klas według numerów.
+
+Zapis posortowanych danych do pliku wynik.txt.
+
+Tworzenie zakładek.
+
+Wyświetlanie uczniów w odpowiednich zakładkach klas.
+
+
+

@@ -1,0 +1,13 @@
+# Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio user files
+*.user
+*.suo
+*.cache
+
+# Build files
+[Dd]ebug/
+[Rr]elease/
